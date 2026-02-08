@@ -1,0 +1,13 @@
+hello
+this is test
+give value
+welcome to give world
+welcome learning learning
+another welcome learning
+final line give
+
+mkdir shell_task
+cd shell_task
+
+^X Exit
+
